@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ka">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IsoDesk.ge | სამუშაო სივრცეები</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header id="main-header" class="scrolled">
+        <div class="logo">
+            <h1><a href="index.html"
+                    style="font-family: 'Fraunces', serif; font-weight: 700; color: var(--text-ink);">IsoDesk<span
+                        style="color: var(--accent-copper);">.ge</span></a></h1>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">მთავარი</a></li>
+                <li><a href="spaces.html" class="active">სივრცეები</a></li>
+                <li><a href="contact.html">კონტაქტი</a></li>
+            </ul>
+        </nav>
+        <div class="burger" id="burger-menu">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </header>
+
+    <main class="catalog-container">
+        <h2 style="text-align: center; margin-top: 40px; font-size: 2.5rem;">აღმოაჩინე შენი სამუშაო გარემო</h2>
+        <p style="text-align: center; color: #666; margin-bottom: 20px;">გაფილტრე და იპოვე საუკეთესო ლოკაცია</p>
+
+        <div class="catalog-layout">
+            <aside class="filters-sidebar">
+                <h3>ფილტრაცია</h3>
+
+                <div class="filter-group">
+                    <h4>მდებარეობა</h4>
+                    <select id="filter-city">
+                        <option value="all">ყველა ქალაქი</option>
+                        <option value="tbilisi">თბილისი</option>
+                        <option value="batumi">ბათუმი</option>
+                        <option value="kutaisi">ქუთაისი</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <h4>სივრცის ტიპი</h4>
+                    <select id="filter-type">
+                        <option value="all">ყველა ტიპი</option>
+                        <option value="hotdesk">საერთო სამუშაო მაგიდა (Hot Desk)</option>
+                        <option value="private">პირადი მყუდრო ოფისი</option>
+                        <option value="meeting">შეხვედრების ოთახი</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <h4>კომფორტი / სერვისები</h4>
+                    <label><input type="checkbox" class="filter-amenity" value="access"> 24/7 წვდომა</label>
+                    <label><input type="checkbox" class="filter-amenity" value="wifi"> სწრაფი Wi-Fi</label>
+                    <label><input type="checkbox" class="filter-amenity" value="coffee"> უფასო ყავა / ჩაი</label>
+                    <label><input type="checkbox" class="filter-amenity" value="parking"> პარკინგი</label>
+                </div>
+            </aside>
+
+            <section class="spaces-grid">
+
+                <div class="space-card" data-city="tbilisi" data-type="hotdesk" data-amenities="access wifi coffee">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80"
+                            alt="Fabrika Hub">
+                    </div>
+                    <div class="card-content">
+                        <span class="badge">თბილისი</span>
+                        <h3 style="margin: 10px 0 5px;">Fabrika Hub - Hot Desk</h3>
+                        <p style="font-size: 0.9rem; color: #666;">ღია, შემოქმედებითი ენერგიით სავსე სივრცე
+                            მარჯანიშვილზე.</p>
+                        <div class="card-footer">
+                            <span class="price-tag">25 ₾ / დღე</span>
+                            <a href="space-details.html" class="btn-primary"
+                                style="padding: 8px 16px; font-size: 0.9rem;">ჯავშანი</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-card" data-city="tbilisi" data-type="private" data-amenities="access wifi parking">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=600&q=80"
+                            alt="Vake Eco-Office">
+                    </div>
+                    <div class="card-content">
+                        <span class="badge">თბილისი</span>
+                        <h3 style="margin: 10px 0 5px;">Vake Eco-Office</h3>
+                        <p style="font-size: 0.9rem; color: #666;">მყუდრო, იზოლირებული ოთახი მცირე გუნდებისთვის ვაკეში.
+                        </p>
+                        <div class="card-footer">
+                            <span class="price-tag">450 ₾ / თვე</span>
+                            <a href="space-details.html" class="btn-primary"
+                                style="padding: 8px 16px; font-size: 0.9rem;">ჯავშანი</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-card" data-city="batumi" data-type="hotdesk" data-amenities="wifi coffee">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=600&q=80"
+                            alt="Batumi Sea Lounge">
+                    </div>
+                    <div class="card-content">
+                        <span class="badge">ბათუმი</span>
+                        <h3 style="margin: 10px 0 5px;">Sea View Lounge</h3>
+                        <p style="font-size: 0.9rem; color: #666;">კომფორტული საერთო სამუშაო სივრცე პირდაპირ ზღვის
+                            სანაპიროსთან.</p>
+                        <div class="card-footer">
+                            <span class="price-tag">30 ₾ / დღე</span>
+                            <a href="space-details.html" class="btn-primary"
+                                style="padding: 8px 16px; font-size: 0.9rem;">ჯავშანი</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-card" data-city="kutaisi" data-type="hotdesk" data-amenities="wifi coffee access">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=600&q=80"
+                            alt="Kutaisi Colab">
+                    </div>
+                    <div class="card-content">
+                        <span class="badge">ქუთაისი</span>
+                        <h3 style="margin: 10px 0 5px;">Kutaisi Colab Space</h3>
+                        <p style="font-size: 0.9rem; color: #666;">ინოვაციური ჰაბი იმერეთის რეგიონში ტექნოლოგიური
+                            სტარტაპებისთვის.</p>
+                        <div class="card-footer">
+                            <span class="price-tag">20 ₾ / დღე</span>
+                            <a href="space-details.html" class="btn-primary"
+                                style="padding: 8px 16px; font-size: 0.9rem;">ჯავშანი</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-card" data-city="tbilisi" data-type="meeting" data-amenities="wifi coffee parking">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&fit=crop&w=600&q=80"
+                            alt="Saburtalo Glass Room">
+                    </div>
+                    <div class="card-content">
+                        <span class="badge">თბილისი</span>
+                        <h3 style="margin: 10px 0 5px;">Saburtalo Glass Room</h3>
+                        <p style="font-size: 0.9rem; color: #666;">ულტრათანამედროვე მინის ოთახი დაფითა და პროექტორით
+                            პრეზენტაციებისთვის.</p>
+                        <div class="card-footer">
+                            <span class="price-tag">50 ₾ / საათი</span>
+                            <a href="space-details.html" class="btn-primary"
+                                style="padding: 8px 16px; font-size: 0.9rem;">ჯავშანი</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-card" data-city="batumi" data-type="private" data-amenities="access wifi parking">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=600&q=80"
+                            alt="Old Town Cabin">
+                    </div>
+                    <div class="card-content">
+                        <span class="badge">ბათუმი</span>
+                        <h3 style="margin: 10px 0 5px;">Old Town Private Cabin</h3>
+                        <p style="font-size: 0.9rem; color: #666;">იზოლირებული და მშვიდი კაბინეტი ძველ ბათუმში
+                            კონცენტრაციისთვის.</p>
+                        <div class="card-footer">
+                            <span class="price-tag">600 ₾ / თვე</span>
+                            <a href="space-details.html" class="btn-primary"
+                                style="padding: 8px 16px; font-size: 0.9rem;">ჯავშანი</a>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-about">
+                <h3>IsoDesk.ge</h3>
+                <p>IsoDesk.ge არის ინოვაციური პლატფორმა, რომელიც ეხმარება ფრილანსერებსა და მცირე გუნდებს იპოვონ იდეალური, მოქნილი სამუშაო სივრცეები საქართველოს მასშტაბით. ჩვენი მიზანია დავასრულოთ გაუთავებელი ძიების პროცესი და შემოგთავაზოთ ჯავშნების ერთიანი სისტემა რეალურ დროში.</p>
+            </div>
+            <div class="footer-meta">
+                <h4>პროექტის ავტორი</h4>
+                <p class="author-name">Tamari Iobidze</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 IsoDesk.ge. ყველა უფლება დაცულია.</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/filters.js"></script>
+
+</body>
+
+</html>

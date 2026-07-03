@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impact Hub | IsoDesk.ge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header id="main-header" class="scrolled">
+        <div class="logo">
+            <h1><a href="index.html">IsoDesk<span style="color: var(--accent-copper);">.ge</span></a></h1>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">მთავარი</a></li>
+                <li><a href="spaces.html" class="active">სივრცეები</a></li>
+                <li><a href="contact.html">კონტაქტი</a></li>
+            </ul>
+        </nav>
+        <div class="burger" id="burger-menu">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </header>
+
+    <main class="details-container">
+        <div class="details-layout">
+            
+            <section class="details-info">
+                <h2 class="section-title" style="font-size: 2.8rem;">Impact Hub Tbilisi</h2>
+                <span class="badge" style="position: static; display: inline-block; margin-bottom: 15px;">თბილისი</span>
+                
+                <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=1200&q=80" alt="Impact Hub Tbilisi" class="main-detail-img">
+                
+                <h3 style="margin-bottom: 15px; color: var(--secondary-forest);">სივრცის შესახებ</h3>
+                <p style="font-size: 1.05rem; color: #444; margin-bottom: 30px;">
+                    Impact Hub Tbilisi არის საერთაშორისო ქსელის წევრი სამუშაო სივრცე, რომელიც მდებარეობს მულტიფუნქციურ კომპლექს „ფაბრიკაში“. სივრცე აერთიანებს ასობით ფრილანსერს, სტარტაპერსა და შემოქმედებით პროფესიონალს, რაც იდეალურ გარემოს ქმნის ნეთვორქინგისთვის.
+                </p>
+
+                <h3 style="margin-bottom: 15px; color: var(--secondary-forest);">რა დაგხვდება ადგილზე?</h3>
+                <ul class="amenities-list">
+                    <li>✓ მაღალი სიჩქარის ოპტიკური Wi-Fi</li>
+                    <li>✓ უფასო არომატული ყავა და ჩაი</li>
+                    <li>✓ 24/7 სრული წვდომა ჰაბთან</li>
+                    <li>✓ კომფორტული შეხვედრების ოთახები</li>
+                    <li>✓ დასასვენებელი და საზიარო ზონები</li>
+                </ul>
+
+                <div id="host-profile" style="margin-top: 40px; padding: 25px; background: #fff; border-radius: var(--radius-lg); box-shadow: var(--shadow-subtle);">
+                    <p style="color: #999;">მასპინძლის ინფორმაცია იტვირთება...</p>
+                </div>
+            </section>
+
+            <aside>
+                <div class="sticky-sidebar">
+                    <h3 style="margin-bottom: 20px; color: var(--secondary-forest); font-size: 1.5rem;">დაჯავშნე ადგილი</h3>
+                    <form id="booking-form">
+                        <div class="form-group">
+                            <label for="booking-name">სახელი, გვარი</label>
+                            <input type="text" id="booking-name" required placeholder="მაგ: თამარ იობიძე">
+                        </div>
+                        <div class="form-group">
+                            <label for="booking-date">თარიღი</label>
+                            <input type="date" id="booking-date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="booking-time">დროიდან - დრომდე</label>
+                            <input type="text" id="booking-time" required placeholder="მაგ: 10:00 - 18:00">
+                        </div>
+                        <button type="submit" class="btn-primary" style="width: 100%; margin-top: 10px;">ჯავშნის მოთხოვნა</button>
+                    </form>
+                    <div id="booking-message" class="booking-success hidden">✨ ჯავშანი წარმატებით გაიგზავნა!</div>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-about">
+                <h3>IsoDesk.ge</h3>
+                <p>IsoDesk.ge არის ინოვაციური პლატფორმა, რომელიც ეხმარება ფრილანსერებსა და მცირე გუნდებს იპოვონ იდეალური, მოქნილი სამუშაო სივრცეები საქართველოს მასშტაბით. ჩვენი მიზანია დავასრულოთ გაუთავებელი ძიების პროცესი და შემოგთავაზოთ ჯავშნების ერთიანი სისტემა რეალურ დროში.</p>
+            </div>
+            <div class="footer-meta">
+                <h4>პროექტის ავტორი</h4>
+                <p class="author-name">Tamari Iobidze</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 IsoDesk.ge. ყველა უფლება დაცულია.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/details.js"></script>
+</body>
+</html>

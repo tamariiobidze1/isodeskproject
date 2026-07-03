@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>კონტაქტი | IsoDesk.ge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header id="main-header" class="scrolled">
+        <div class="logo">
+            <h1><a href="index.html">IsoDesk<span style="color: var(--accent-copper);">.ge</span></a></h1>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">მთავარი</a></li>
+                <li><a href="spaces.html">სივრცეები</a></li>
+                <li><a href="contact.html" class="active">კონტაქტი</a></li>
+            </ul>
+        </nav>
+        <div class="burger" id="burger-menu">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </header>
+
+    <main class="catalog-container" style="max-width: 900px; margin: 40px auto 0 auto;">
+        <section class="text-center">
+            <h2 class="section-title">დაგვიკავშირდით</h2>
+            <p style="color: #666; margin-bottom: 40px;">გაქვთ შეკითხვები? მოგვწერეთ და ჩვენი გუნდი მალევე გიპასუხებთ</p>
+        </section>
+
+        <section style="background: var(--card-bg); padding: 40px; border-radius: var(--radius-lg); box-shadow: var(--shadow-subtle); margin-bottom: 60px;">
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="contact-name">თქვენი სახელი</label>
+                    <input type="text" id="contact-name" required placeholder="მაგ: თამარი">
+                </div>
+                <div class="form-group">
+                    <label for="contact-email">ელ-ფოსტა</label>
+                    <input type="email" id="contact-email" required placeholder="example@domain.com">
+                </div>
+                <div class="form-group">
+                    <label for="contact-message">შეტყობინება</label>
+                    <textarea id="contact-message" rows="5" required placeholder="ჩაწერეთ თქვენი შეკითხვა დეტალურად..."></textarea>
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%;">გაგზავნა</button>
+            </form>
+        </section>
+
+        <section class="accordion-container">
+            <h2 class="section-title text-center" style="margin-bottom: 30px; font-size: 1.8rem;">ხშირად დასმული კითხვები</h2>
+            
+            <div class="accordion-item">
+                <button class="accordion-header">როგორ მუშაობს სივრცის დაჯავშნა? <span style="color: var(--accent-copper);">+</span></button>
+                <div class="accordion-content">
+                    <p>ირჩევთ სასურველ სივრცეს კატალოგში, უთითებთ სახელს, თარიღსა და დროს, რის შემდეგაც აგზავნით მოთხოვნას. ჩვენი ადმინისტრატორი რამდენიმე წუთში დაგიდასტურებთ ჯავშანს.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-header">შესაძლებელია ჯავშნის გაუქმება? <span style="color: var(--accent-copper);">+</span></button>
+                <div class="accordion-content">
+                    <p>დიახ, ჯავშნის გაუქმება ან თარიღის შეცვლა სრულიად უფასოა დაგეგმილ დრომდე 24 საათით ადრე.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="accordion-header">ყავა, ჩაი და ინტერნეტი შედის საფასურში? <span style="color: var(--accent-copper);">+</span></button>
+                <div class="accordion-content">
+                    <p>დიახ, ყველა ჩვენს სივრცეში მაღალსიჩქარიანი ინტერნეტი და ცხელი სასმელები სრულიად უფასოა და შედის მომსახურების ღირებულებაში.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-about">
+                <h3>IsoDesk.ge</h3>
+                <p>IsoDesk.ge არის ინოვაციური პლატფორმა, რომელიც ეხმარება ფრილანსერებსა და მცირე გუნდებს იპოვონ იდეალური, მოქნილი სამუშაო სივრცეები საქართველოს მასშტაბით. ჩვენი მიზანია დავასრულოთ გაუთავებელი ძიების პროცესი და შემოგთავაზოთ ჯავშნების ერთიანი სისტემა რეალურ დროში.</p>
+            </div>
+            <div class="footer-meta">
+                <h4>პროექტის ავტორი</h4>
+                <p class="author-name">Tamari Iobidze</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 IsoDesk.ge. ყველა უფლება დაცულია.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>
